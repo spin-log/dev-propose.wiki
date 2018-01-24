@@ -1,6 +1,7 @@
 A few graphic designers:
 
-- [David Rudnick](https://www.youtube.com/watch?v=-ejp4AvetSA)
+- [David Rudnick](http://davidrudnick.org/)
+  - Lecture – [«Crisis of Graphic Practices: Challenges of the Next Decades»](https://www.youtube.com/watch?v=-ejp4AvetSA)
 - [Bráulio Amado](https://www.instagram.com/braulioamado/)
 - [Eric Hu](http://erichu.info/)
 
