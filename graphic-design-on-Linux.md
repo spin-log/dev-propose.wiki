@@ -4,6 +4,8 @@ A few graphic designers:
   - [«Crisis of Graphic Practices: Challenges of the Next Decades»](https://www.youtube.com/watch?v=-ejp4AvetSA)
 - [Bráulio Amado](https://www.instagram.com/braulioamado/)
 - [Eric Hu](http://erichu.info/)
+- [Devine Lu Linvega](http://xxiivv.com/)
+  - [Dotgrid](https://dribbble.com/shots/4073246-Dotgrid)
 
 I can't think of many ways to even approach graphic design on Linux.
 
