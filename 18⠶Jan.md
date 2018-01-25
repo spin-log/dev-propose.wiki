@@ -10,4 +10,4 @@
 ## 25
 
 - [Peston _geek of the week_ competition](https://github.com/spin-log/dev-propose/wiki/Peston-geek-of-the-week-competition)
-- [Python library to work with spin⠶log](https://github.com/spin-log/dev-propose/wiki/_new)
+- [Python library to work with spin⠶log](https://github.com/spin-log/dev-propose/wiki/Python-library-to-work-with-spin%E2%A0%B6log)
