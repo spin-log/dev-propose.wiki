@@ -1,0 +1,1 @@
+would be handy to have some way of telling if swap files are identical to the original, or some indicator to the contrary like a diff method and/or timestamp? often when a file was edited then computer crashed/battery died it will leave one or two .swp files, and opening the original can create yet another
