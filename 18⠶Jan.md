@@ -6,3 +6,7 @@
 
 - [use Firefox history sqlite3 database](https://github.com/spin-log/dev-propose/wiki/use-Firefox-history-sqlite3-database)
 - [graphic design on Linux](https://github.com/spin-log/dev-propose/wiki/graphic-design-on-Linux)
+
+## 25
+
+- [Peston _geek of the week_ competition](https://github.com/spin-log/dev-propose/wiki/Peston-geek-of-the-week-competition)
