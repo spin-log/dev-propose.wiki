@@ -14,3 +14,5 @@
 - [Log of non Twitter social](https://github.com/spin-log/dev-propose/wiki/Log-of-non-Twitter-social)
 - [Python planets index](https://github.com/spin-log/dev-propose/wiki/Python-planet-index)
 - [eng reeds](https://github.com/spin-log/dev-propose/wiki/eng-reeds)
+- [noto documentation](https://github.com/spin-log/dev-propose/wiki/noto-documentation)
+- [new blog 2018](https://github.com/spin-log/dev-propose/wiki/new-blog-2018)
