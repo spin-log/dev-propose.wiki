@@ -12,6 +12,7 @@ tasks that could be worth automating include:
 ```
 
 ```mmd
+-tasks that could be worth automating include:
 -:adding a URL to the list
 -..optional argument to specify a date
 -..else default to adding to the current day
