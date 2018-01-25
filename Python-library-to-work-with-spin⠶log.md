@@ -9,4 +9,4 @@ tasks that could be worth automating include:
 
 (etc.)
 
-Better again - store an SQLite database on AWS
+Better again - store an SQLite database on AWS and run checks against this rather than a git repo
