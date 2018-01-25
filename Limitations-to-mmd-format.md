@@ -22,3 +22,5 @@ tasks that could be worth automating include:
 -..else default to unread (unchecked box: `[ ]`)
 -,:retrieving a URL from the list
 ```
+
+I would propose treating it similarly to `#` at this point - each subsequent `,` added to the symbol should indicate a further level back up the nesting hierarchy.
