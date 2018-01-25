@@ -1,6 +1,6 @@
 Take for example the following section, written in `.md` and `.mmd` - note how the syntax of `,,` imposes a maximum nesting level - arguably good, since overly nested writing more often than not is indicative of overspecification, but ultimately it's kind of limiting for a format intended for technical writing.
 
-```md
+```markdown
 tasks that could be worth automating include:
 
 - adding a URL to the list
