@@ -23,4 +23,6 @@ tasks that could be worth automating include:
 -,:retrieving a URL from the list
 ```
 
+- (example [via](https://github.com/spin-log/dev-propose/wiki/Python-library-to-work-with-spin%E2%A0%B6log))
+
 I would propose treating it similarly to `#` at this point - each subsequent `,` added to the symbol should indicate a further level back up the nesting hierarchy.
