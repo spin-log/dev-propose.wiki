@@ -8,3 +8,5 @@ tasks that could be worth automating include:
 - retrieving a URL from the list
 
 (etc.)
+
+Better again - store an SQLite database on AWS
