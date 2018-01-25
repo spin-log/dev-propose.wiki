@@ -46,7 +46,6 @@ sqlite3 places.sqlite "SELECT * FROM moz_places LIMIT 1;"
 
 - https://askubuntu.com/questions/412844/can-i-view-firefox-history-with-the-terminal#412890
 - non-technical description: https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data#firefox:linux:fx57
-- 
 
 ---
 
