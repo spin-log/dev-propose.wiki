@@ -9,6 +9,7 @@ tasks that could be worth automating include:
       - create default day if doesn't already exist
   - optional argument to specify as 'read' (checked box: `[x]`)
     - else default to unread (unchecked box: `[ ]`)
+- retrieving a URL from the list
 ```
 
 ```mmd
@@ -19,4 +20,5 @@ tasks that could be worth automating include:
 -..create default day if doesn't already exist
 -,,optional argument to specify as 'read' (checked box: `[x]`)
 -..else default to unread (unchecked box: `[ ]`)
+-,:retrieving a URL from the list
 ```
