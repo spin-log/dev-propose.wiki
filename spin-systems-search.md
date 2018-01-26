@@ -15,4 +15,4 @@ To focus on the latter, this seems to dovetail with the qu-in project I already 
   - locations of repos on the local machine, mapped to the set of spin-systems projects [remote]
   - this would be a good place to 
 - spin ⠶ arb ⠶ [id](https://github.com/spin-arb/in/) hosts identity mappings
-  - e.g. of all the components of the projects, their tree structure, which will give a capacity to ⠶-address
+  - e.g. of all the components of the projects, their tree structure, standardising ⠶-address notation
