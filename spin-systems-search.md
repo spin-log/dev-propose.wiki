@@ -16,3 +16,4 @@ To focus on the latter, this seems to dovetail with the qu-in project I already 
   - this would be a good place to 
 - spin ⠶ arb ⠶ [id](https://github.com/spin-arb/in/) hosts identity mappings
   - e.g. of all the components of the projects, their tree structure, standardising ⠶-address notation
+  - would be nice if you wouldn't have to write links manually, just do `[[spin ⠶ arb ⠶ in]]` or `[[qu ⠶ β]]` and have it figure out what was being indicated (I already do this as a form of shorthand in writing notes, so would be good to have this logic followed by a program)
