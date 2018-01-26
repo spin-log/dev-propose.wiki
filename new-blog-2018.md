@@ -5,3 +5,4 @@ This would seem to be related to but not just some subset of the documenting (wh
 ## Some nice blogs
 
 - [Max Bernstein](https://github.com/tekknolagi/tekknolagi.github.com)
+  - [links to blogs he thinks look nice](https://bernsteinbear.com/favorites/)
