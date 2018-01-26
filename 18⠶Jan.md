@@ -24,3 +24,4 @@
 - [spin systems search](https://github.com/spin-log/dev-propose/wiki/spin-systems-search)
 - [finish writing AWS introductory guide](https://github.com/lmmx/devnotes/wiki/AWS-info---introductory-guide)
 - [PDF crop tool](https://github.com/spin-log/dev-propose/wiki/PDF-crop-tool)
+- [unicode finder](https://github.com/spin-log/dev-propose/wiki/unicode-finder)
