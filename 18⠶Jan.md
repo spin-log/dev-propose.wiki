@@ -17,3 +17,4 @@
 - [noto documentation](https://github.com/spin-log/dev-propose/wiki/noto-documentation)
 - [new blog 2018](https://github.com/spin-log/dev-propose/wiki/new-blog-2018)
 - [spin systems search](https://github.com/spin-log/dev-propose/wiki/spin-systems-search)
+- [keep learning AWS](https://github.com/lmmx/devnotes/wiki/AWS-info---introductory-guide)
