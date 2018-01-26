@@ -1,6 +1,8 @@
 ## 23
 
 - [gracefully recovering vim swap files](https://github.com/spin-log/dev-propose/wiki/gracefully-recovering-vim-swap-files)
+- TODO: finish mmdparse
+  - TODO: use mmdparse in sp⠶s⠶gen⠶arb⠶in⠶src⠶read-vc
 
 ## 24
 
