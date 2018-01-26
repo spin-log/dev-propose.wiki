@@ -1,3 +1,7 @@
 In addition to [documenting](https://github.com/spin-log/dev-propose/wiki/noto-documentation) the thinking/design behind the way of work I'm moving towards, I want to be able to self-publish on [spin.systems](http://spin.systems) (for the first time!)
 
 This would seem to be related to but not just some subset of the documenting (which is done for myself rather than to be presented)
+
+## Some nice blogs
+
+- [Max Bernstein](https://github.com/tekknolagi/tekknolagi.github.com)
