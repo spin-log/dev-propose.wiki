@@ -18,5 +18,9 @@
 - [eng reeds](https://github.com/spin-log/dev-propose/wiki/eng-reeds)
 - [noto documentation](https://github.com/spin-log/dev-propose/wiki/noto-documentation)
 - [new blog 2018](https://github.com/spin-log/dev-propose/wiki/new-blog-2018)
+
+## 26
+
 - [spin systems search](https://github.com/spin-log/dev-propose/wiki/spin-systems-search)
 - [finish writing AWS introductory guide](https://github.com/lmmx/devnotes/wiki/AWS-info---introductory-guide)
+- [PDF crop tool](https://github.com/spin-log/dev-propose/wiki/PDF-crop-tool)
