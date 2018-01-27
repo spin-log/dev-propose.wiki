@@ -1,0 +1,2 @@
+- I've been wanting to do something related to history for a while, and [today]() decided I'd do so with the `pore` namespace
+- I came across this list of underacknowledged women in CS: https://www.hillelwayne.com/post/important-women-in-cs/
