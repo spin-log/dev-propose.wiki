@@ -1,0 +1,1 @@
+the effect in [the video for Mindstream](https://youtu.be/unMl7h715sY) by Meat Beat Manifesto (1992) where the ♻️ symbol runs along the triangular path would be neat to try and recreate - e.g. I'm looking for an excuse to use [Images.jl](https://github.com/JuliaImages.jl)
