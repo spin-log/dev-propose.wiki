@@ -30,3 +30,4 @@
 ## 27
 
 - [screenreader accessible equations](https://github.com/spin-log/dev-propose/wiki/screenreader-accessible-equations)
+- [Python dev timeline](https://github.com/spin-log/dev-propose/wiki/Python-dev-timeline)
