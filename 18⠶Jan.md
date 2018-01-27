@@ -1,6 +1,6 @@
 ## 7
 
-- [arXiv OAI-Eel interface](https://github.com/spin-log/dev-propose/wiki/)
+- [arXiv OAI-Eel interface](arxiv-OAI-Eel-interface)
 
 ## 23
 
