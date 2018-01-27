@@ -31,3 +31,4 @@
 
 - [screenreader accessible equations](https://github.com/spin-log/dev-propose/wiki/screenreader-accessible-equations)
 - [Python dev timeline](https://github.com/spin-log/dev-propose/wiki/Python-dev-timeline)
+- [animated vector video masks](https://github.com/spin-log/dev-propose/wiki/animated-vector-video-masks)
