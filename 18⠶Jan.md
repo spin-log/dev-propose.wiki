@@ -26,3 +26,7 @@
 - [PDF crop tool](https://github.com/spin-log/dev-propose/wiki/PDF-crop-tool)
 - [unicode finder](https://github.com/spin-log/dev-propose/wiki/unicode-finder)
 - [move wikis to local](https://github.com/spin-log/dev-propose/wiki/move-wikis-to-local)
+
+## 27
+
+- [screenreader accessible equations](https://github.com/spin-log/dev-propose/wiki/screenreader-accessible-equations)
