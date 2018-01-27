@@ -32,4 +32,4 @@
 - [screenreader accessible equations](https://github.com/spin-log/dev-propose/wiki/screenreader-accessible-equations)
 - [Python dev timeline](https://github.com/spin-log/dev-propose/wiki/Python-dev-timeline)
 - [animated vector video masks](https://github.com/spin-log/dev-propose/wiki/animated-vector-video-masks)
-- [history of CS project](https://www.hillelwayne.com/post/important-women-in-cs/)
+- [history of CS project](https://github.com/spin-log/dev-propose/wiki/history-of-CS-project)
