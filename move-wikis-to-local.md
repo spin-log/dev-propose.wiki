@@ -13,6 +13,6 @@ to clarify a point:
 1. parse header list (or headers)
 2. read HTML tables (R definitely has new web scraping packages to make this easy? httr is it?)
 3. get papers + paper PDF + presentation PDF
-  - also get paper arXiv ID/NIPS ID etc. if applicable
-  - this will lead to the task of making a general way to annotate a scholarly resource from its URL
+    - also get paper arXiv ID/NIPS ID etc. if applicable
+    - this will lead to the task of making a general way to annotate a scholarly resource from its URL
 4. output all these readings into a download process (if you think you're tough enough!)
