@@ -40,3 +40,7 @@
 - [[history of CS project]]
 - [[summarise Julia ecosystem changes]]
 - [[purge bad quadrille demarcators]]
+
+## 28
+
+- [[address S7 memory]]
