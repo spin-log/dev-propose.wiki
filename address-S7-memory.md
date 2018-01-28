@@ -1,0 +1,3 @@
+- deduplicate across comp./S7
+- compare file sizes?
+- no programmatic access? failed last time
