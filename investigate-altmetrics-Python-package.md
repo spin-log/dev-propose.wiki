@@ -1,0 +1,2 @@
+- there's an altmetrics package now, potentially could be used to get Twitter data
+- could I use it to get list of tweeters of top papers so far in a day, and cross-ref against who I follow so as to get a view of 'my timeline' without logging in? (big goal)
