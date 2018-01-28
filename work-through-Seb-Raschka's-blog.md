@@ -1,0 +1,2 @@
+- didn't realise he wrote blogs before books
+- up to 2016: https://sebastianraschka.com/blog/index.html
