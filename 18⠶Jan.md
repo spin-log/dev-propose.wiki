@@ -44,3 +44,4 @@
 ## 28
 
 - [[address S7 memory]]
+- [[investigate altmetrics Python package]]
