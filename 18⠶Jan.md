@@ -31,6 +31,7 @@
 - [[PDF crop tool]]
 - [[unicode finder]]
 - [[move wikis to local]]
+- [[queck feeds]]
 
 ## 27
 
