@@ -48,3 +48,4 @@
 - [[investigate altmetrics Python package]]
 - [[mmd vim format]]
 - [[work through Seb Raschka's blog]]
+- [[learn how to move efficiently in vim]]
