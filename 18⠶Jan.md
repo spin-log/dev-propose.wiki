@@ -47,3 +47,4 @@
 - [[address S7 memory]]
 - [[investigate altmetrics Python package]]
 - [[mmd vim format]]
+- [[work through Seb Raschka's blog]]
