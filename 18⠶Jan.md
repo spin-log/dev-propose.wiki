@@ -19,13 +19,13 @@
 - [[Python library to work with spin⠶log]]
 - [[log of non Twitter social]]
 - [[Python planets index]]
-- [[eng reeds](eng-reeds)
-- [[noto documentation](noto-documentation)
-- [[new blog 2018](new-blog-2018)
+- [[eng reeds]]
+- [[noto documentation]]
+- [[new blog 2018]]
 
 ## 26
 
-- [[spin systems search](spin-systems-search)
+- [[spin systems search]]
 - [[finish writing AWS introductory guide]]
   - https://github.com/lmmx/devnotes/wiki/AWS-info---introductory-guide
 - [[PDF crop tool]]
