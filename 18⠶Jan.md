@@ -15,7 +15,7 @@
 
 ## 25
 
-- [[Peston _geek of the week_ competition]]
+- [[Peston geek of the week competition]]
 - [[Python library to work with spin⠶log]]
 - [[log of non Twitter social]]
 - [[Python planets index]]
@@ -53,3 +53,4 @@
 - [[make a dev-admire log]]
 - [[pen cleanup and organise]]
 - [[poll GDPR study]]
+- [[GUI git versioned app]]
