@@ -55,3 +55,4 @@
 - [[poll GDPR study]]
 - [[GUI git versioned app]]
 - [[Aggregate ML blogs]]
+- [[revive permut.co]]
