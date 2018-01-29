@@ -56,3 +56,4 @@
 - [[GUI git versioned app]]
 - [[Aggregate ML blogs]]
 - [[revive permut.co]]
+- [[analyse shots and maybe make more]]
