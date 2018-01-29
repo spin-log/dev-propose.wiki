@@ -14,6 +14,6 @@ log:
 mat  space
 ```
 
-While `arc` has a number of components now -- little projects I came up with while studying combinatorics and visual group theory, a few analyses of literary works, and a tool for 'braille' encoding ([similar to this](https://web.archive.org/web/20150512020549/http://kek.2fh.co/dots/)) -- this `log` hasn't seen much development. The idea I had for it was to house the output of processing dictionaries etc. (which have steadily been added to `qu` ⠶ `app` ⠶ `dat` ⠶ `cyl` ⠶ `dicts`) using the combinatorial processors in `arc` (`arc` is a 'synonym'/shortname for `appendens`), and for it to do so with a numerical addressing of the namespaces involved (the management of which would fall to `spin` ⠶ `s`)
+While `arc` has a number of components now -- little projects I came up with while studying combinatorics and visual group theory, a few analyses of literary works, and a tool for 'braille' encoding ([similar to this](https://web.archive.org/web/20150512020549/http://kek.2fh.co/dots/)) -- this `log` hasn't seen much development. The idea I had for it was to house the output of processing dictionaries etc. (which have steadily been added to `qu` ⠶ `app` ⠶ `dat` ⠶ `cyl` ⠶ `dicts`) using the combinatorial processors in `arc` (`arc` is a 'synonym'/shortname for `appendens`, a project devoted to mathematics), and for it to do so with a numerical addressing of the namespaces involved (the management of which would fall to `spin` ⠶ `s`)
 
 - see: [[develop spin⠶s]]
