@@ -2,4 +2,5 @@
 - needs to save files in a git repo, e.g. notes on a reading
 - could have an OCR extension to copy notes from e.g. a PDF via tesseract
 - needs to have keybindings in text areas
+  - stretch goal could be to implement custom interface cf. standard textarea
 - needs to manage conversion to markdown
