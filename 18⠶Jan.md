@@ -51,3 +51,4 @@
 - [[learn how to move efficiently in vim]]
 - [[develop spin⠶fan]]
 - [[make a dev-admire log]]
+- [[pen cleanup and organise]]
