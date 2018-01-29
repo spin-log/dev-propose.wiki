@@ -1,0 +1,2 @@
+- there's a list of contributors at https://github.com/python/planet/blob/master/config/config.ini
+- index all the posts according to author, and store this in ...?
