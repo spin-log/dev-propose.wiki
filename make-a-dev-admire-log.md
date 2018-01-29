@@ -1,0 +1,3 @@
+to come up with great ideas, it isn't enough to just write down your favourite ideas that come naturally. If it were, I'd have better projects going I guess! It would probably be better to treat creativity as something to be cultivated, and to start by collecting projects you admire. This would also make a really positive habit, but it will give insight into what makes a creative project - and when placed together, patterns or themes will surely appear more clearly, or else can be sought out.
+
+this idea came to me after looking at prosthetic knowledge's twitter feed, which is just a stream of fascinating future-oriented projects (and makes me wonder how the author keeps track of them all).
