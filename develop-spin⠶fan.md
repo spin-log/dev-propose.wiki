@@ -1,0 +1,19 @@
+While writing the January 2018 entry on the [dev-review](https://github.com/spin-log/dev-review/wiki/18⠶Jan) wiki, in explaining [for documentation purposes] the function of `spin`⠶`log`, I realised there was actually a second, and supposed to be connected `log` as well as under `reeds`, which 
+
+> In the general projects I use as a sort of memory palace (some parts of which have proven more robust over time than others), I have a couple of main projects - "[spin.systems](http://spin.systems/)" (abbrev. `spin`) and "queck" (abbrev. `qu`). _spin.systems_ came about towards the end of my time at university, as I was reading into optics, graphics, and physics alongside some advanced mathematical topics in algebra and machine learning, and the overwhelming amount of information seemed to call for a creative approach to organisation. _queck_ started off as a planned concept for a writing application, and turned into a broader project of reconsidering organisation/conceptual compartmentalisation. They're each quite conceptually dense, but they've provided a satisfying constancy over the last couple of years, and I see them as ultimately far more sustainable, nourishing, and enabling than my previous workflow equivalents in spreadsheets and proprietary, unnecessarily self-limiting notemaking environments.
+
+`log` is a subproject of _spin.systems_ with a couple of meanings — the more developed (also more recently thought up, and more literal) one is simply that it is 'responsible for' all logs under `spin` [and `queck`, with which `spin` 'interacts']. The other is the name of a slightly complicated modular arrangement under `spin` ⠶ `fan`, in which `arc` and `log` are subdirectories (I initiated the repos on GitHub but still haven't pushed the changes made in the past 2 years).
+
+```sh
+louis ~/spin/fan $ ls *
+arc:
+atom     braille  ciel  dat.mmt  federated  liquid       noto     reed
+atomism  bubble   cyc   ed       forage     mmdl.module  poetics  tort
+
+log:
+mat  space
+```
+
+While `arc` has a number of components now -- little projects I came up with while studying combinatorics and visual group theory, a few analyses of literary works, and a tool for 'braille' encoding ([similar to this](https://web.archive.org/web/20150512020549/http://kek.2fh.co/dots/)) -- this `log` hasn't seen much development. The idea I had for it was to house the output of processing dictionaries etc. (which have steadily been added to `qu` ⠶ `app` ⠶ `dat` ⠶ `cyl` ⠶ `dicts`), and for it to do so with a numerical addressing of the namespaces involved (the management of which would fall to `spin` ⠶ `s`)
+
+- see: [[develop spin⠶s]]
