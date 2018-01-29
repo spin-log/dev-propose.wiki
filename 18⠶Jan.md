@@ -52,3 +52,4 @@
 - [[develop spin⠶fan]]
 - [[make a dev-admire log]]
 - [[pen cleanup and organise]]
+- [[poll GDPR study]]
