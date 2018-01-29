@@ -1,0 +1,2 @@
+- permut.co hasn't been used for a while, but it'd actually be the perfect domain for more study on combinatorics
+- could connect via `arc` and use the domain for more (or just leave `syn` as is and take a more structured approach)
