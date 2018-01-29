@@ -1,0 +1,5 @@
+- it's about time to try and make a writer app
+- needs to save files in a git repo, e.g. notes on a reading
+- could have an OCR extension to copy notes from e.g. a PDF via tesseract
+- needs to have keybindings in text areas
+- needs to manage conversion to markdown
