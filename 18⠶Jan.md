@@ -57,3 +57,7 @@
 - [[Aggregate ML blogs]]
 - [[revive permut.co]]
 - [[analyse shots and maybe make more]]
+
+## 29
+
+- [[reed log list]]
