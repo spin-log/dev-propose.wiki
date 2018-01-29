@@ -1,0 +1,3 @@
+I was thinking of making a `shots-fr` (which would imply a `shoot-fr` command to populate it with images of translations I've done...
+
+- TODO: analyse repo usage, maybe find a way to visualise for all repos (see: `spin-arb`:`in`)
