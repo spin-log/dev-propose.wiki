@@ -50,3 +50,4 @@
 - [[work through Seb Raschka's blog]]
 - [[learn how to move efficiently in vim]]
 - [[develop spin⠶fan]]
+- [[make a dev-admire log]]
