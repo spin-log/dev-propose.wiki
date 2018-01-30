@@ -1,5 +1,5 @@
 Welcome to the dev-propose wiki!
 
-- 2018
+- ⑱
   - [[18⠶Jan]]
   - [[18⠶Feb]]
