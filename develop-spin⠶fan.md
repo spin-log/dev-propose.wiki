@@ -28,3 +28,9 @@ While `arc` has a number of components now -- little projects I came up with whi
 - this is still amenable to the dictionary/numerical processing idea (maybe? hmmmmm)
 - it seems to make sense if you imagine the `mat` directory 'exfiltrates' the content of all logs together, e.g. on specific topics?
 - unsure about this implementation but going ahead with this for the `dev` namespace (now abbreviated as `space`)
+
+### early implementation note
+
+- after adding a script to clone the `dev` [name]space under `log`, there are now git repos under the git repo.
+- it might be wise to add these to the gitignore (in fact, all except src? or does src need to be moved?)
+- I'd suggest only the processed results of the namespace should be versioned
