@@ -1,0 +1,4 @@
+- the new logs are great, but it's a shame I lost anything I didn't read pre-2018
+- a good idea would be to 'travel back in time' to 2017, and add entries for the months going back
+- the best way to do this is probably to scroll back in 2 windows, one with tweets and one with likes (because otherwise I'll be seeing the same tweets twice most likely, and may forget if I've seen a given link
+- to do so into a single list again would be time consuming (to have to separate the types of post after already looking through them), so probably best when doing this to have all logs open and put them in immediately
