@@ -6,3 +6,4 @@
   - a proper table would be more appropriate, but not sure this is a sufficiently user accessible (cf. machine accessible) task (i.e. complexity of repeatedly doing so makes it likely a user [me] would fall out of the habit of keeping it maintained)
 - could have `tw` entities as parent list nodes (but unsure if ideal to mix resources like this? 😕 )
 - could somewhat standardise this by having resources be checkboxed (unlike `tw`) in log
+- pretty apparent to me that `tw` metadata is somewhat incident/throwaway/will likely be [/made] redundant
