@@ -15,4 +15,5 @@ update - thought I hadn't made this decision, turns out I did
   - repo link is also a subnode, gets a `code` tag
 - see https://github.com/naiveoculus/ocu-log/wiki/18⠶Jan
 
-notably, use of quadrille delimiters makes it apparent this is not for mobile entry, and preferably not for manual entry at all
+- notably, use of quadrille delimiters makes it apparent this is not for mobile entry, and preferably not for manual entry at all (but manual would be fine)
+  - authorYY format makes papers accessible (though duplicates may arise, obviously prefer identifiers)
