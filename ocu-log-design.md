@@ -7,3 +7,10 @@
 - could have `tw` entities as parent list nodes (but unsure if ideal to mix resources like this? 😕 )
 - could somewhat standardise this by having resources be checkboxed (unlike `tw`) in log
 - pretty apparent to me that `tw` metadata is somewhat incident/throwaway/will likely be [/made] redundant
+
+update - thought I hadn't made this decision, turns out I did
+
+- paper is main event
+  - `tw` link is a subnode, gets a `via` tag
+  - repo link is also a subnode, gets a `code` tag
+- see https://github.com/naiveoculus/ocu-log/wiki/18⠶Jan
