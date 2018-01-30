@@ -66,3 +66,4 @@
 ## 30
 
 - [[ocu log design]]
+- [[edu-log]]
