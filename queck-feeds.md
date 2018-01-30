@@ -7,3 +7,5 @@
 thinking:
 - what if items were 'magnetised' to sections, which displayed on save
   - could be post-hoc, I guess, preferably though entire workflow would be contained in the save interaction (down to file assign), a universal namespace of granularity _sur mesure_
+
+- see also: `qu`⠶[`feed-arc`](https://github.com/queck/feed-arc)
