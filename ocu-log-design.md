@@ -17,3 +17,9 @@ update - thought I hadn't made this decision, turns out I did
 
 - notably, use of quadrille delimiters makes it apparent this is not for mobile entry, and preferably not for manual entry at all (but manual would be fine)
   - authorYY format makes papers accessible (though duplicates may arise, obviously prefer identifiers)
+
+## programmatic write/access
+
+(TBC)
+
+see also: https://twitter.com/markus_with_k/status/958267788442955776
