@@ -19,3 +19,9 @@ While `arc` has a number of components now -- little projects I came up with whi
 - see: [[develop spin⠶s]]
 
 (TBC!)
+
+### proposal
+
+- what if the `space` under `log` (in `spin`⠶`fan`⠶`log`) represented the namespace,
+  - so there'd be `reed` with its set of logs, `dev` with its set of logs, and then any other part of the system (i.e. remote org. 'part') that needed logs could have them stored in one place (i.e. locally, under the `log` dir, with multiple namespaces)
+- the problem with this is that it seems to represent duplication (but *actually* the wikis aren't downloaded and don't sit normally with the project, so it is Actually Good to have them here?)
