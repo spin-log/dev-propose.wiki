@@ -14,3 +14,5 @@ update - thought I hadn't made this decision, turns out I did
   - `tw` link is a subnode, gets a `via` tag
   - repo link is also a subnode, gets a `code` tag
 - see https://github.com/naiveoculus/ocu-log/wiki/18⠶Jan
+
+notably, use of quadrille delimiters makes it apparent this is not for mobile entry, and preferably not for manual entry at all
