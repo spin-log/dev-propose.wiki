@@ -71,4 +71,4 @@
 
 ## 31
 
-- [[use bibtools]]
+- [[use bibtool]]
