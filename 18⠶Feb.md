@@ -3,3 +3,4 @@
 - [[run train log]]
 - [[ocu init tw link]]
 - [[Dev interlink gen on site]]
+- [[spaCy literary meme analysis]]
