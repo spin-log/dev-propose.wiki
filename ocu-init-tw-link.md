@@ -1,2 +1,3 @@
 - on ocu.spin.systems init, make entries for all prior `tw` s.t. rather than referring to `tw` one can point to `spin` and follow back to `tw` OR be compelled to exit walled garden/not have links be t.co obfuscated (also makes direct internal addressing for spin usage
   - probably other benefits, but idea stemmed from awkwardness of figuring out where to find Baxter (EEG/ErrP paper March 2017 from MIT/Boston labs)
+    - on which note, `labs` integration entry point!
