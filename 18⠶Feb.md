@@ -1,5 +1,5 @@
 ## 1
 
-- [[run/train log]]
+- [[run train log]]
 - [[ocu init tw link]]
 - [[Dev interlink gen on site]]
