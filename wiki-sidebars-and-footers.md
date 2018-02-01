@@ -1,0 +1,20 @@
+- [ ] create list of all wikis (below)
+- [ ] create sidebars and footers for all wikis:
+  - [ ] `dev`
+    - [ ] `dev`
+    - [ ] `pro`
+    - [ ] `rev`
+  - [ ] `eln`
+    - [ ] `nts`
+    - [ ] `run`
+  - [ ] `reed`
+    - [ ] `bio`
+    - [ ] `ocu`
+    - [ ] `inf`
+    - [ ] `lus`
+    - [ ] `src`
+    - [ ] `doc`
+    - [ ] `vid`
+    - [ ] `edu`
+    - [ ] `pol`
+    - [ ] `jl`
