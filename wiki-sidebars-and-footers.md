@@ -7,8 +7,9 @@
   - [ ] `eln`
     - [ ] `nts`
     - [ ] `run`
-  - [ ] `reed`
+  - [ ] `reed`⠶`log`
     - [ ] `bio`
+    - [ ] `web`
     - [ ] `ocu`
     - [ ] `inf`
     - [ ] `lus`
@@ -18,3 +19,9 @@
     - [ ] `edu`
     - [ ] `pol`
     - [ ] `jl`
+  - [ ] `reed`⠶`log` (papers)
+    - [ ] `log`
+    - [ ] `csp`
+    - [ ] `sps`
+    - [ ] `app`
+    - [ ] `loc` (no wiki)
