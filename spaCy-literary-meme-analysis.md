@@ -1,0 +1,4 @@
+- Darius Kazemi wrote a bot that scans literary works for common texting abbreviations and tweets new versions of the "is your child texting about ___" meme (where acronyms are replaced by fabricated examples of a topic, or in Darius's version using excerpts from a given literary work)
+- often his results aren't all that funny in the way human-made [cf. procedurally generated] ones are
+- would it be possible to use `spaCy` to score the potential matches in some way?
+- I nominate for starting material: Schopenhauer's _TWaW&R_, and [paper I have on logical atomism... was it Russell or Wittgenstein's?]
