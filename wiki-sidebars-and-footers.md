@@ -1,24 +1,24 @@
 - [ ] create list of all wikis (below)
 - [ ] create sidebars and footers for all wikis:
-  - [x] `dev`
-    - [x] `dev` (s+f)
-    - [x] `pro` (s+f)
-    - [x] `rev` (s+f)
+  - [x] `dev` (s+f)
+    - [x] `dev`
+    - [x] `pro`
+    - [x] `rev`
   - [ ] `eln` (TODO: f)
     - [x] `nts` (s)
     - [x] `run` (s)
-  - [ ] `reed`⠶`log`
-    - [ ] `bio`
-    - [ ] `web`
-    - [ ] `ocu`
-    - [ ] `inf`
-    - [ ] `lus`
-    - [ ] `src`
-    - [ ] `doc`
-    - [ ] `vid`
-    - [ ] `edu`
-    - [ ] `pol`
-    - [ ] `jl`
+  - [x] `reed`⠶`log` (s+f)
+    - [x] `bio`
+    - [x] `web`
+    - [x] `ocu`
+    - [x] `inf`
+    - [x] `lus`
+    - [x] `src`
+    - [x] `doc`
+    - [x] `vid`
+    - [x] `edu`
+    - [x] `pol`
+    - [x] `jl`
   - [ ] `reed`⠶`log` (papers)
     - [ ] `log`
     - [ ] `csp`
