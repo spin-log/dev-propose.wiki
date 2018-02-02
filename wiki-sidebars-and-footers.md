@@ -1,12 +1,12 @@
 - [ ] create list of all wikis (below)
 - [ ] create sidebars and footers for all wikis:
-  - [ ] `dev`
-    - [ ] `dev`
-    - [ ] `pro`
-    - [ ] `rev`
-  - [ ] `eln`
-    - [ ] `nts`
-    - [ ] `run`
+  - [x] `dev`
+    - [x] `dev` (s+f)
+    - [x] `pro` (s+f)
+    - [x] `rev` (s+f)
+  - [ ] `eln` (TODO: f)
+    - [x] `nts` (s)
+    - [x] `run` (s)
   - [ ] `reed`⠶`log`
     - [ ] `bio`
     - [ ] `web`
