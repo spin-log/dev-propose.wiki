@@ -5,3 +5,7 @@
 - [[Dev interlink gen on site]]
 - [[spaCy literary meme analysis]]
 - [[wiki sidebars and footers]]
+
+## 3
+
+- [[Python Processing alternative]]
