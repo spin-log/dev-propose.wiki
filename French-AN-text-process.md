@@ -3,3 +3,5 @@
 
 - stuck in XML!
 - see also: parlparse
+
+- moved to: [`dev`](https://github.com/spin-log/dev/wiki/French-AN-text-process)
