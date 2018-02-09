@@ -9,3 +9,7 @@
 ## 3
 
 - [[Python Processing alternative]]
+
+## 8
+
+- [[French AN text process]]
