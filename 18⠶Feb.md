@@ -17,3 +17,7 @@
 ## 10
 
 - [[Julia matching markets]]
+
+## 12
+
+- [[min qu⠶poll plan]]
