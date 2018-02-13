@@ -21,3 +21,7 @@
 ## 12
 
 - [[min qu⠶poll plan]]
+
+## 13
+
+- [[extending qu⠶arx⠶inf to tw]]
