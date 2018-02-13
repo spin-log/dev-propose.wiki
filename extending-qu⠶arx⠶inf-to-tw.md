@@ -1,0 +1,2 @@
+- I'd like to be able to use Twitter as an input - I did explore using the Twitter API earlier this month
+  - see: [qu⠶ocu Twitter DM app](https://github.com/spin-log/dev/wiki/qu%E2%A0%B6ocu-Twitter-DM-app)
