@@ -10,4 +10,5 @@ This would seem to be related to but not just some subset of the documenting (wh
 
 ## Not blogs but nice sites
 
-- http://danielgrigsby.net/
+- [danielgrigsby.net/](http://danielgrigsby.net/)
+  - font: [Cardo, UnifrakturCook](https://fonts.googleapis.com/css?family=Cardo:700|UnifrakturCook:700)
