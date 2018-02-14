@@ -2,5 +2,5 @@
 - this could be aligned with [[extending qu⠶arx⠶inf to tw]] by also searching `tw` for matches
   - one thing to consider here is how the system will handle:
     - flagging ownership (words like "our work")
-    - updating searches - will it be possible to track changes over time?
+    - updating searches - will it be possible to track changes in metrics over time?
     - nesting: QTs
