@@ -11,3 +11,5 @@
 > - Sort­ing and merg­ing of BibTeX data bases ac­cord­ing to a free de­fin­able sort key.
 >
 > - Gen­er­a­tion of uni­form ref­er­ence keys ac­cord­ing to pre­de­fined rules or ac­cord­ing to an own spec­i­fi­ca­tion.
+
+- see also doi2bib.org
