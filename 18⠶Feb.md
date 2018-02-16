@@ -29,3 +29,7 @@
 ## 14
 
 - [[extending qu⠶arx⠶inf to OAI]]
+
+## 15
+
+- [[automated log handling]]
