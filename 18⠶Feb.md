@@ -33,3 +33,4 @@
 ## 15
 
 - [[automated log handling]]
+- [[all CLI reader workflow]]
