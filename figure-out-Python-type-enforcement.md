@@ -1,0 +1,4 @@
+- I've been using Python types in my code and never thought to check they were being used!
+- this is a new feature in Python 3, there don't seem to be notes on S.O. yet?
+  - e.g. [here](https://stackoverflow.com/questions/9305751/force-ensure-python-class-attributes-to-be-of-specific-type)
+- I would imagine there's some module that needs to be imported to run the type checking?
