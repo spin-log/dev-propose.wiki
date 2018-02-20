@@ -34,3 +34,7 @@
 
 - [[automated log handling]]
 - [[all CLI reader workflow]]
+
+## 20
+
+- [[autogenerate reed log footers from repo list]]
