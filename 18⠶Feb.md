@@ -38,3 +38,4 @@
 ## 20
 
 - [[autogenerate reed log footers from repo list]]
+- [[git log Android app]]
