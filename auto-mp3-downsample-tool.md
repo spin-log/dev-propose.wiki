@@ -1,0 +1,5 @@
+- I repeatedly use `lame --mp3input -b 128 input.mp3 output.mp3` to downsample MP3s
+  - or other values for 128, [via Wikipedia](https://en.wikipedia.org/wiki/MP3):
+  - 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256 and 320
+- would be better to have a script that takes a target file size (e.g. 10 MB) and downsamples to that
+  - better again if it would be possible to model/estimate optimal bitrate
