@@ -1,0 +1,3 @@
+- unlike a desktop browser (where you can use OneTab to collapse tabs into a list) there's no mass operation support for Chrome tabs on Android
+- the nearest functionality is 'Share' context menu, which necessitates an app
+- I could write an app that syncs to the `log` git repos in `reed`
