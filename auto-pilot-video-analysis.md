@@ -1,0 +1,3 @@
+- see `spin⠶na⠶dat⠶spinners⠶p⠶em⠶auto-pilot`
+- Python module for the reading of image files from screenshots or live feeds and application of basic image analysis techniques over time
+- to use with numpy, read a mkv file, find the start/stop points [in time] of a motion (e.g. an arm moving), ideally just loading the appropriate segment of the video into memory not the full file [permitting use on films etc.]
