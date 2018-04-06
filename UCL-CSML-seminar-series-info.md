@@ -1,0 +1,3 @@
+- get info from http://www.csml.ucl.ac.uk/events/series/7
+- some have slides, parse this into a readable web page
+- make as a subproject of conf (just give up and let non-conference events go in conf already!)
